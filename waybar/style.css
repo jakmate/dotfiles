@@ -128,7 +128,8 @@ button:hover {
 #custom-power,
 #custom-brightness,
 #custom-volume,
-#custom-microphone {
+#custom-microphone,
+#custom-tailscale{
 	padding: 4px 12px;
 	margin: 2px;
 	background: rgba(25, 25, 32, 0.8);
@@ -148,6 +149,7 @@ button:hover {
 #custom-volume:hover,
 #custom-brightness:hover,
 #custom-microphone:hover,
+#custom-tailscale:hover,
 #custom-workspace1:hover,
 #custom-workspace2:hover,
 #custom-workspace3:hover,
